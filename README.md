@@ -7,6 +7,10 @@
 > accumulated before the gesture was recognised, fast swipes start on the first report, and multi-finger
 > swipe distances are about 40% shorter. The panel profile also runs with one-finger scrolling
 > (`--one-finger-scroll`, hold 0.45 s then move to drag) so a one-finger swipe scrolls like two.
+>
+> **Install:** download the universal `MacTouch.dmg` from [Releases](https://github.com/janmichek/mactouch-sis/releases)
+> (drag **MacTouch** into Applications; right-click → Open the first time on another Mac), or build from
+> source with `git clone https://github.com/janmichek/mactouch-sis && cd mactouch-sis && ./install.sh`.
 
 A touchscreen driver for macOS. Touch screen monitors that work on Windows without a driver do
 nothing on a Mac, or move the pointer on the wrong display; MacTouch, a menu bar app, makes them work:
